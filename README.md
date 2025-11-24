@@ -2,15 +2,13 @@
 
 A new Flutter project.
 
-## Getting Started
+## Appointments With Notifications
 
-This project is a starting point for a Flutter application.
+This is for a Flutter application for appointments.
+When due time is met, there is a notification.
+It uses Hive for local storage.
+<img width="451" height="885" alt="image" src="https://github.com/user-attachments/assets/3931bd4b-a366-4fd7-a773-e88574c68466" />
 
-A few resources to get you started if this is your first Flutter project:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+
